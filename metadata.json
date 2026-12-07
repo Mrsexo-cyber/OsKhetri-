@@ -1,0 +1,6 @@
+{
+  "name": "OSKHETRI",
+  "description": "India-first Kirana Business Operating System foundation with offline-first ledger, RBAC authentication, normalized database, and responsive Material 3 workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

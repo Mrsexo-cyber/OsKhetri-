@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OSKHETRI</string>
+    <string name="tagline">India-First Kirana Business Operating System</string>
+    <string name="error_invalid_credentials">Invalid email or password.</string>
+    <string name="error_permission_denied">You do not have permission for this action.</string>
+    <string name="status_online">Online &amp; Synced</string>
+    <string name="status_offline">Offline Queue Active</string>
+</resources>

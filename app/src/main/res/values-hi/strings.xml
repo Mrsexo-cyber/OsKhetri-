@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OSKHETRI</string>
+    <string name="tagline">भारत-प्रथम किराना बिज़नेस ऑपरेटिंग सिस्टम</string>
+    <string name="error_invalid_credentials">अमान्य ईमेल या पासवर्ड।</string>
+    <string name="error_permission_denied">आपको इस कार्य की अनुमति नहीं है।</string>
+    <string name="status_online">ऑनलाइन और सिंक</string>
+    <string name="status_offline">ऑफ़लाइन कतार सक्रिय</string>
+</resources>

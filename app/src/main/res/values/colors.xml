@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="graphite">#FF202522</color>
+    <color name="warm_white">#FFF7F7F4</color>
+    <color name="emerald">#FF287A57</color>
+    <color name="charcoal">#FF252A27</color>
+    <color name="neutral_grey">#FF777F79</color>
+    <color name="border_subtle">#FFE5E8E4</color>
+</resources>
